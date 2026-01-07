@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>1.Check whether a number is positive, negative, or zero.</h1>
+    <div class="box">
+        <h2>check Number</h2>
+        <input type="number" id="num" placeholder="Enter your Name">
+        <button onclick="checkNumber()">Check</button>
+        <p id="result"></p>
+    </div><hr>
+    <!-- 2.Find if a given number is even or odd. -->
+     <h1>2.Find if a given number is even or odd.</h1>
+     <h3>Even or Odd</h3>
+     <div class="box">
+        <input type="number" id="num2" placeholder="enter your Number">
+        <button onclick="checkEvenOdd()">Check</button>
+        <p id="result2"></p>
+     </div><hr>
+    <!-- 3.Check if a person is eligible to vote based on age. -->
+     <h1>3.Check if a person is eligible to vote based on age.</h1>
+    <div class="box">
+        <h2>Enter Your Age</h2>
+
+        <input type="number" id="age" placeholder="Enter your age">
+        <button onclick="checkEligibility()">Check</button>
+
+        <p id="result3"></p>
+    </div><hr>
+    <!-- 4.Compare two numbers and print the greater one. -->
+     <h1>4. Compare two numbers</h1>
+<div class="box">
+    <input type="number" id="numA" placeholder="First number"><br><br>
+    <input type="number" id="numB" placeholder="Second number"><br><br>
+    <button onclick="compareNumbers()">Compare</button>
+    <p id="result4"></p>
+</div><hr>
+<!-- task 5 -->
+ <h1>5. Check whether a year is a leap year</h1>
+
+    <div class="box">
+        <input type="number" id="year" placeholder="Enter year">
+        <button onclick="checkLeapYear()">Check</button>
+        <p id="result5"></p>
+    </div><hr>
+    <!-- 6.Validate username length (minimum 5 characters).. -->
+     <h1>6.Validate username length (minimum 5 characters).</h1>
+      <div class="box">
+        <input type="text" id="username" placeholder="Enter username">
+        <button onclick="validateUsername()">Check</button>
+        <p id="result6"></p>
+    </div><hr>
+    <!-- 7.Check if a given character is a vowel or consonant. -->
+     <h1>7.Check if a given character is a vowel or consonant.</h1>
+     <div class="box">
+        <input type="text" id="char" placeholder="Enter a character" maxlength="1">
+        <button onclick="checkVowel()">Check</button>
+        <p id="result7"></p>
+    </div><hr>
+    <!-- 8.Print grade based on marks using conditions. -->
+     <h1>8.Print grade based on marks using conditions.</h1>
+      <div class="box">
+        <input type="number" id="marks" placeholder="Enter your marks">
+        <button onclick="checkGrade()">Check Grade</button>
+        <p id="result8"></p>
+    </div><hr>
+    <!-- 9.Check if a number is divisible by both 3 and 5. -->
+     <h1> 9.Check if a number is divisible by both 3 and 5.</h1>
+    <div class="box">
+        <input type="number" id="number" placeholder="Enter a number">
+        <button onclick="checkDivisible()">Check</button>
+        <p id="result9"></p>
+    </div><hr>
+    <!-- task 10 -->
+     <h1>10. Display AM or PM Based on Hour</h1>
+
+    <div class="box">
+        <input type="number" id="hour" placeholder="Enter hour (0–23)">
+        <button onclick="checkAMPM()">Check</button>
+        <p id="result10"></p>
+    </div>
+    <!-- 11.Print numbers from 1 to 10 using a loop. -->
+     <h1>11.Print numbers from 1 to 10 using a loop.</h1>
+    <div class="box">
+        <button onclick="printNumbers()">Print Numbers</button>
+        <p id="result11"></p>
+    </div><hr>
+    <!-- 12.Print all even numbers between 1 and 50. -->
+     <h1>12.Print all even numbers between 1 and 50.</h1>
+    <div class="box">
+        <button onclick="printEvenNumbers()">Print Even Numbers</button>
+        <p id="result12"></p>
+    </div><hr>
+    <!-- 13.Calculate the sum of numbers from 1 to n. -->
+     <h1>13.Calculate the sum of numbers from 1 to n.</h1>
+    <div class="box">
+    <input type="number" id="num13" placeholder="Enter a number">
+    <button onclick="calculateSum()">Calculate</button>
+    <p id="result13"></p>
+</div><hr>
+<!-- 14.Print multiplication table of a given number. -->
+ <h1>14. Print Multiplication Table of a Number</h1>
+    <div class="box">
+        <input type="number" id="num14" placeholder="Enter a number">
+        <button onclick="printTable()">Print Table</button>
+        <p id="result14"></p>
+    </div><hr>
+<!-- 15.Reverse a number using a loop. -->
+ <h1>15. Reverse a Number Using a Loop</h1>
+    <div class="box">
+        <input type="number" id="num15" placeholder="Enter a number">
+        <button onclick="reverseNumber()">Reverse</button>
+        <p id="result15"></p>
+    </div><hr>
+    <!-- 16.Count digits in a given number. -->
+   <h1>16. Count Digits in a Given Number</h1>
+
+    <div class="box">
+        <input type="number" id="num16" placeholder="Enter a number">
+        <button onclick="countDigits()">Count Digits</button>
+        <p id="result16"></p>
+    </div><hr>
+    <!-- 17. Print All Elements of an Array -->
+     <h1>17. Print All Elements of an Array</h1>
+
+    <div class="box">
+        <button onclick="printArray()">Print Array Elements</button>
+        <p id="result17"></p>
+    </div><hr>
+     <!-- <h1>18. Find Factorial of a Number</h1> -->
+    <h1>18. Find Factorial of a Number</h1>
+    <div class="box">
+        <input type="number" id="num18" placeholder="Enter a number">
+        <button onclick="findFactorial()">Find Factorial</button>
+        <p id="result18"></p>
+    </div><hr>
+    <!-- 19.Print Fibonacci series up to n terms. -->
+      <h1>19. Print Fibonacci Series up to N Terms</h1>
+
+    <div class="box">
+        <input type="number" id="num19" placeholder="Enter number of terms">
+        <button onclick="printFibonacci()">Print Series</button>
+        <p id="result19"></p>
+    </div><hr>
+    <!-- 20. Find the Largest Number in an Array -->
+     <h1>20. Find the Largest Number in an Array</h1>
+
+    <div class="box">
+        <input type="text" id="arrayInput" placeholder="Enter numbers separated by commas">
+        <button onclick="findLargest()">Find Largest</button>
+        <p id="result20"></p>
+    </div><hr>
+    <!-- <h1>21. Find the Length of a Given String</h1> -->
+     <h1>21. Find the Length of a Given String</h1>
+
+    <div class="box">
+        <input type="text" id="textInput" placeholder="Enter a string">
+        <button onclick="findLength()">Find Length</button>
+        <p id="result21"></p>
+    </div><hr>
+    <!-- 22. Convert a String to Uppercase -->
+    <h1>22. Convert a String to Uppercase</h1>
+
+    <div class="box">
+      <input type="text" id="textInput22" placeholder="Enter a string">
+        <button onclick="convertUppercase()">Convert</button>
+        <p id="result22"></p>
+    </div><hr>
+    <!-- 23. Check whether a string contains the word "JavaScript" -->
+<h1>23. Check if String Contains "JavaScript"</h1>
+
+<div class="box">
+    <input type="text" id="textInput23" placeholder="Enter a sentence">
+    <button onclick="checkJavaScript()">Check</button>
+    <p id="result23"></p>
+</div><hr>
+<!-- 24. Reverse a Given String -->
+<h1>24. Reverse a Given String</h1>
+
+<div class="box">
+    <input type="text" id="textInput24" placeholder="Enter a string">
+    <button onclick="reverseString()">Reverse</button>
+    <p id="result24"></p>
+</div><hr>
+<!--  -->
+<!-- 25. Count Number of Vowels in a String -->
+<h1>25. Count Number of Vowels in a String</h1>
+
+<div class="box">
+    <input type="text" id="textInput25" placeholder="Enter a string">
+    <button onclick="countVowels()">Count Vowels</button>
+    <p id="result25"></p>
+</div><hr>
+<!-- 26.Replace all spaces in a string with hyphens -->
+<h1>26. Replace all spaces in a string with hyphens</h1>
+<div class="box">
+    <input type="text" id="textInput26" placeholder="Enter a string">
+    <button onclick="replaceSpaces26()">Replace</button>
+    <p id="result26"></p>
+</div><hr>
+<!--  -->
+<h1>27. Check if a string is a palindrome</h1>
+<div class="box">
+    <input type="text" id="palindromeInput" placeholder="Enter a string">
+    <button onclick="checkPalindrome()">Check</button>
+    <p id="result27"></p>
+</div><hr>
+<!-- 28 -->
+<h1>28. Extract first 5 characters from a string</h1>
+
+<div class="box">
+    <input type="text" id="text28" placeholder="Enter a string">
+    <button onclick="extractFirstFive()">Extract</button>
+    <p id="result28"></p>
+</div><hr>
+<!-- task 29 -->
+ <h1>29. Remove extra spaces from a string</h1>
+
+<div class="box">
+    <input type="text" id="text29" placeholder="Enter a string with extra spaces">
+    <button onclick="removeExtraSpaces()">Remove Spaces</button>
+    <p id="result29"></p>
+</div><hr>
+<!-- task 30 -->
+ <h1>30. Find the index of a specific character in a string</h1>
+
+<div class="box">
+    <input type="text" id="text30" placeholder="Enter a string">
+    <input type="text" id="char30" placeholder="Enter character" maxlength="1">
+    <button onclick="findCharIndex()">Find Index</button>
+    <p id="result30"></p>
+</div><hr>
+<h1>31. Add a New Element to the End of an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput31" placeholder="Enter array elements separated by commas">
+    <input type="text" id="newElement31" placeholder="Enter new element">
+    <button onclick="addToArray()">Add Element</button>
+    <p id="result31"></p>
+</div><hr>
+<h1>32. Remove the First Element from an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput32" placeholder="Enter array elements separated by commas">
+    <button onclick="removeFirstElement()">Remove First Element</button>
+    <p id="result32"></p>
+</div><hr>
+<!-- task 33 -->
+<h1>33. Find the Length of an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput33" placeholder="Enter array elements separated by commas">
+    <button onclick="arrayLength()">Find Length</button>
+    <p id="result33"></p>
+</div><hr>
+<!-- task 34 -->
+<h1>34. Check if an Element Exists in an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput34" placeholder="Enter array elements separated by commas">
+    <input type="text" id="element34" placeholder="Enter element to search">
+    <button onclick="checkElement()">Check</button>
+    <p id="result34"></p>
+</div><hr>
+<!-- task 35 -->
+ <h1>35. Sort an Array of Numbers in Ascending Order</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput35" placeholder="Enter numbers separated by commas">
+    <button onclick="sortArray()">Sort</button>
+    <p id="result35"></p>
+</div><hr>
+<!-- task 36 -->
+ <h1>36. Reverse an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput36" placeholder="Enter numbers separated by commas">
+    <button onclick="reverseArray()">Reverse</button>
+    <p id="result36"></p>
+</div><hr>
+<!-- task 37 -->
+ <h1>37. Find the Sum of All Elements in an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput37" placeholder="Enter numbers separated by commas">
+    <button onclick="sumArray()">Find Sum</button>
+    <p id="result37"></p>
+</div><hr>
+<!-- task 38 -->
+ <h1>38. Find the Smallest Number in an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput38" placeholder="Enter numbers separated by commas">
+    <button onclick="findSmallest()">Find Smallest</button>
+    <p id="result38"></p>
+</div><hr>
+<!-- task 39 -->
+<h1>39. Merge Two Arrays into One</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput39a" placeholder="Enter first array (comma separated)">
+    <input type="text" id="arrayInput39b" placeholder="Enter second array (comma separated)">
+    <button onclick="mergeArrays()">Merge Arrays</button>
+    <p id="result39"></p>
+</div>
+<!-- task 40 -->
+ <h1>40. Remove Duplicate Values from an Array</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput40" placeholder="Enter array (comma separated)">
+    <button onclick="removeDuplicates()">Remove Duplicates</button>
+    <p id="result40"></p>
+</div><hr>
+<!-- task 41 -->
+ <h1>41. Store a Username in localStorage</h1>
+
+<div class="box">
+    <input type="text" id="usernameInput41" placeholder="Enter username">
+    <button onclick="storeUsername()">Store Username</button>
+    <p id="result41"></p>
+</div><hr>
+<!-- task 42 -->
+<h1>42. Retrieve and Display Data from localStorage</h1>
+
+<div class="box">
+    <button onclick="retrieveUsername()">Retrieve Username</button>
+    <p id="result42"></p>
+</div><hr>
+<!-- task 43 -->
+ <h1>43. Remove a Specific Item from localStorage</h1>
+
+<div class="box">
+    <button onclick="removeUsername()">Remove Username</button>
+    <p id="result43"></p>
+</div><hr>
+<!-- task 44 -->
+ <h1>44. Clear All Data from sessionStorage</h1>
+
+<div class="box">
+    <button onclick="clearSessionData()">Clear Session Data</button>
+    <p id="result44"></p>
+</div><hr>
+<!-- task 45 -->
+<h1>45. Store an Array in localStorage using JSON</h1>
+
+<div class="box">
+    <input type="text" id="arrayInput45" placeholder="Enter numbers separated by commas">
+    <button onclick="storeArray()">Store Array</button>
+    <p id="result45"></p>
+</div><hr>
+
+<!-- task 46 -->
+ <h1>46. Convert a JavaScript Object into JSON String</h1>
+
+<div class="box">
+    <button onclick="convertObjectToJSON()">Convert Object</button>
+    <p id="result46"></p>
+</div><hr>
+<!-- task 47 -->
+ <h1>47. Convert JSON String to JavaScript Object</h1>
+
+<div class="box">
+    <button onclick="convertJSONToObject()">Convert JSON</button>
+    <p id="result47"></p>
+</div><hr>
+<!-- task 48 -->
+ <h1>48. Access a Specific Value from a JSON Object</h1>
+
+<div class="box">
+    <button onclick="accessJSONValue()">Access Value</button>
+    <p id="result48"></p>
+</div><hr>
+<!-- task 49 -->
+<h1>49. Handle Division by Zero Error</h1>
+
+<div class="box">
+    <input type="number" id="num49a" placeholder="Enter numerator">
+    <input type="number" id="num49b" placeholder="Enter denominator">
+    <button onclick="divideNumbers()">Divide</button>
+    <p id="result49"></p>
+</div>
+
+
+<!-- task 50 -->
+ <h1>50.Display a custom error message when input is empty.</h1>
+ <div class="box">
+    <input type="text" id="input0" placeholder="Enter something">
+    <button onclick="checkEmptyInput()">Submit</button>
+    <p id="result0"></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+<script>
+    function checkNumber(){
+        let number=document.getElementById("num").value;
+        let result=document.getElementById("result");
+
+        if(number>0){
+            result.innerText="The number is positive";
+        }
+        else if(number<0){
+            result.innerText="The number is Negative";
+        }
+        else if(number==0){
+            result.innerText="The number is Zero";  
+        }
+        else{
+            result.innerText="Please enter a valid number";
+        }
+    }
+    // task 2
+    function checkEvenOdd(){
+        let num=document.getElementById("num2").value;
+        let result=document.getElementById("result2");
+        if(num==""){
+            result.innerText="please enter a number";
+        }
+        else if(num%2==0){
+            result.innerText="The number is Even"
+        }
+        else{
+            result.innerText="The number is Odd"
+        }
+    }
+    // task 3
+    function checkEligibility() {
+            let age = document.getElementById("age").value;
+            let result = document.getElementById("result3");
+
+            if (age === "") {
+                result.innerText = "Please enter your age";
+            }
+            else if (age >= 18) {
+                result.innerText = "You are eligible to vote ✅";
+            }
+            else {
+                result.innerText = "You are not eligible to vote ❌";
+            }
+        }
+        // task 4
+       function compareNumbers() {
+    let num1 = document.getElementById("numA").value;
+    let num2 = document.getElementById("numB").value;
+    let result = document.getElementById("result4");
+
+    if (num1 === "" || num2 === "") {
+        result.innerText = "Enter both numbers";
+    } else if (num1 > num2) {
+        result.innerText = num1 + " is greater";
+    } else if (num2 > num1) {
+        result.innerText = num2 + " is greater";
+    } else {
+        result.innerText = "Both are equal";
+    }
+}
+// task 5
+ function checkLeapYear() {
+            let year = document.getElementById("year").value;
+            let result = document.getElementById("result5");
+
+            if (year === "") {
+                result.innerText = "Please enter a year";
+            }
+            else if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+                result.innerText = year + " is a Leap Year ✅";
+            }
+            else {
+                result.innerText = year + " is NOT a Leap Year ❌";
+            }
+        }
+        // task 6
+          function validateUsername() {
+            let username = document.getElementById("username").value;
+            let result = document.getElementById("result6");
+
+            if (username === "") {
+                result.innerText = "Please enter a username";
+            }
+            else if (username.length >= 5) {
+                result.innerText = "Username is valid ✅";
+            }
+            else {
+                result.innerText = "Username must be at least 5 characters ❌";
+            }
+        }
+        // task 7
+        function checkVowel() {
+            let char = document.getElementById("char").value.toLowerCase();
+            let result = document.getElementById("result7");
+
+            if (char === "") {
+                result.innerText = "Please enter a character";
+            }
+            else if (!isNaN(char)) {
+                result.innerText = "Please enter a valid alphabet";
+            }
+            else if (char === "a" || char === "e" || char === "i" || char === "o" || char === "u") {
+                result.innerText = "It is a Vowel";
+            }
+            else {
+                result.innerText = "It is a Consonant";
+            }
+        }
+         function checkGrade() {
+            let marks = document.getElementById("marks").value;
+            let result = document.getElementById("result8");
+
+            if (marks === "") {
+                result.innerText = "Please enter marks";
+            }
+            else if (marks < 0 || marks > 100) {
+                result.innerText = "Please enter marks between 0 and 100";
+            }
+            else if (marks >= 90) {
+                result.innerText = "Grade: A";
+            }
+            else if (marks >= 80) {
+                result.innerText = "Grade: B";
+            }
+            else if (marks >= 70) {
+                result.innerText = "Grade: C";
+            }
+            else if (marks >= 60) {
+                result.innerText = "Grade: D";
+            }
+            else {
+                result.innerText = "Grade: Fail";
+            }
+        }
+        // task 8
+          function checkDivisible() {
+            let num = document.getElementById("number").value;
+            let result = document.getElementById("result9");
+
+            if (num === "") {
+                result.innerText = "Please enter a number";
+            }
+            else if (num % 3 === 0 && num % 5 === 0) {
+                result.innerText = num + " is divisible by both 3 and 5 ✅";
+            }
+            else {
+                result.innerText = num + " is NOT divisible by both 3 and 5 ❌";
+            }
+        }
+        // task 10
+        function checkAMPM() {
+            let hour = document.getElementById("hour").value;
+            let result = document.getElementById("result10");
+
+            if (hour === "") {
+                result.innerText = "Please enter the hour";
+            }
+            else if (hour < 0 || hour > 23) {
+                result.innerText = "Please enter a valid hour (0–23)";
+            }
+            else if (hour < 12) {
+                result.innerText = "It is AM";
+            }
+            else {
+                result.innerText = "It is PM";
+            }
+        }
+        // task 11
+        function printNumbers() {
+            let result = document.getElementById("result11");
+            let output = "";
+
+            for (let i = 1; i <= 10; i++) {
+                output += i + " ";
+            }
+
+            result.innerText = output;
+        }
+        // task 12
+         function printEvenNumbers() {
+            let result = document.getElementById("result12");
+            let output = "";
+
+            for (let i = 1; i <= 50; i++) {
+                if (i % 2 === 0) {
+                    output += i + " ";
+                }
+            }
+
+            result.innerText = output;
+        }
+        // task 13
+       function calculateSum() {
+    let n = document.getElementById("num13").value;
+    let result = document.getElementById("result13");
+
+    if (n === "" || n < 1) {
+        result.innerText = "Please enter a positive number";
+    } else {
+        let sum = 0;
+        for (let i = 1; i <= n; i++) {
+            sum += i;
+        }
+        result.innerText = "Sum from 1 to " + n + " is: " + sum;
+    }
+}
+// task 14
+ function printTable() {
+            let num = document.getElementById("num14").value;
+            let result = document.getElementById("result14");
+
+            if (num === "") {
+                result.innerText = "Please enter a number";
+            } else {
+                let output = "";
+                for (let i = 1; i <= 10; i++) {
+                    output += `${num} x ${i} = ${num * i}\n`;
+                }
+                // Replace newline characters with <br> for HTML display
+                result.innerHTML = output.replace(/\n/g, "<br>");
+            }
+        }
+        // task 15
+         function reverseNumber() {
+            let num = document.getElementById("num15").value;
+            let result = document.getElementById("result15");
+
+            if (num === "") {
+                result.innerText = "Please enter a number";
+            } else {
+                let reversed = 0;
+                let temp = parseInt(num);
+
+                while (temp > 0) {
+                    let digit = temp % 10;
+                    reversed = reversed * 10 + digit;
+                    temp = Math.floor(temp / 10);
+                }
+
+                result.innerText = "Reversed Number: " + reversed;
+            }
+        }
+        // task 16
+         function countDigits() {
+            let num = document.getElementById("num16").value;
+            let result = document.getElementById("result16");
+
+            if (num === "") {
+                result.innerText = "Please enter a number";
+            } else {
+                // Convert number to string to count digits
+                let count = Math.abs(num).toString().length;
+                result.innerText = "Number of digits: " + count;
+            }
+        }
+        // task 17
+          function printArray() {
+            let arr = [10, 20, 30, 40, 50];
+            let result = document.getElementById("result17");
+            let output = "";
+
+            for (let i = 0; i < arr.length; i++) {
+                output += arr[i] + " ";
+            }
+
+            result.innerText = output;
+        }
+        // task 18
+          function findFactorial() {
+            let num = document.getElementById("num18").value;
+            let result = document.getElementById("result18");
+
+            if (num === "" || num < 0) {
+                result.innerText = "Please enter a valid non-negative number";
+            } else {
+                let fact = 1;
+                for (let i = 1; i <= num; i++) {
+                    fact *= i;
+                }
+                result.innerText = "Factorial of " + num + " is: " + fact;
+            }
+        }
+        // task 19
+         function printFibonacci() {
+            let n = document.getElementById("num19").value;
+            let result = document.getElementById("result19");
+
+            if (n === "" || n <= 0) {
+                result.innerText = "Please enter a positive number";
+            } else {
+                let a = 0, b = 1;
+                let output = "";
+
+                for (let i = 1; i <= n; i++) {
+                    output += a + " ";
+                    let next = a + b;
+                    a = b;
+                    b = next;
+                }
+
+                result.innerText = output;
+            }
+        }
+        // task 20
+         function findLargest() {
+            let input = document.getElementById("arrayInput").value;
+            let result = document.getElementById("result20");
+
+            if (input === "") {
+                result.innerText = "Please enter some numbers";
+                return;
+            }
+
+            let arr = input.split(",").map(Number);
+            let largest = arr[0];
+
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] > largest) {
+                    largest = arr[i];
+                }
+            }
+
+            result.innerText = "Largest number is: " + largest;
+        }
+        // task 21
+        function findLength() {
+            let text = document.getElementById("textInput").value;
+            let result = document.getElementById("result21");
+
+            if (text === "") {
+                result.innerText = "Please enter a string";
+            } else {
+                result.innerText = "Length of the string is: " + text.length;
+            }
+        }
+        // task 22
+         function convertUppercase() {
+    let text = document.getElementById("textInput22").value;
+    let result = document.getElementById("result22");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } else {
+        result.innerText = "Uppercase: " + text.toUpperCase();
+    }
+}
+// task 23
+function checkJavaScript() {
+    let text = document.getElementById("textInput23").value;
+    let result = document.getElementById("result23");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } 
+    else if (text.includes("JavaScript")) {
+        result.innerText = "The string contains 'JavaScript' ✅";
+    } 
+    else {
+        result.innerText = "The string does NOT contain 'JavaScript' ❌";
+    }
+}
+// task 24
+function reverseString() {
+    let text = document.getElementById("textInput24").value;
+    let result = document.getElementById("result24");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } else {
+        let reversed = "";
+        for (let i = text.length - 1; i >= 0; i--) {
+            reversed += text[i];
+        }
+        result.innerText = "Reversed String: " + reversed;
+    }
+}
+// task 25
+function countVowels() {
+    let text = document.getElementById("textInput25").value.toLowerCase();
+    let result = document.getElementById("result25");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } else {
+        let count = 0;
+        for (let i = 0; i < text.length; i++) {
+            if (
+                text[i] === 'a' || 
+                text[i] === 'e' || 
+                text[i] === 'i' || 
+                text[i] === 'o' || 
+                text[i] === 'u'
+            ) {
+                count++;
+            }
+        }
+        result.innerText = "Number of vowels: " + count;
+    }
+}
+// task 26
+function replaceSpaces26() {
+    let text = document.getElementById("textInput26").value;
+    let result = document.getElementById("result26");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } else {
+        result.innerText = "Result: " + text.replace(/ /g, "-");
+    }
+}
+// task 27
+function checkPalindrome() {
+    let text = document.getElementById("palindromeInput").value.toLowerCase();
+    let result = document.getElementById("result27");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+        return;
+    }
+
+    // Remove spaces
+    let cleanText = text.replace(/\s+/g, "");
+    let reversedText = cleanText.split("").reverse().join("");
+
+    if (cleanText === reversedText) {
+        result.innerText = "It is a Palindrome ✅";
+    } else {
+        result.innerText = "It is NOT a Palindrome ❌";
+    }
+}
+// task 28
+function extractFirstFive() {
+    let text = document.getElementById("text28").value;
+    let result = document.getElementById("result28");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } 
+    else if (text.length < 5) {
+        result.innerText = "String must have at least 5 characters";
+    } 
+    else {
+        result.innerText = "First 5 characters: " + text.substring(0, 5);
+    }
+}
+// task 29
+function removeExtraSpaces() {
+    let text = document.getElementById("text29").value;
+    let result = document.getElementById("result29");
+
+    if (text === "") {
+        result.innerText = "Please enter a string";
+    } else {
+        // Remove extra spaces (leading, trailing, and between words)
+        let cleanedText = text.trim().replace(/\s+/g, " ");
+        result.innerText = "Result: " + cleanedText;
+    }
+}
+// task 30
+function findCharIndex() {
+    let text = document.getElementById("text30").value;
+    let char = document.getElementById("char30").value;
+    let result = document.getElementById("result30");
+
+    if (text === "" || char === "") {
+        result.innerText = "Please enter both string and character";
+    } else {
+        let index = text.indexOf(char);
+        if (index === -1) {
+            result.innerText = `Character '${char}' not found in the string`;
+        } else {
+            result.innerText = `Character '${char}' found at index: ${index}`;
+        }
+    }
+}
+// task 31
+function addToArray() {
+    let arrInput = document.getElementById("arrayInput31").value;
+    let newElement = document.getElementById("newElement31").value;
+    let result = document.getElementById("result31");
+
+    if (arrInput === "" || newElement === "") {
+        result.innerText = "Please enter both the array and the new element";
+    } else {
+        // Convert input string to array
+        let arr = arrInput.split(",").map(item => item.trim());
+        arr.push(newElement); // Add new element at the end
+        result.innerText = "Updated Array: [" + arr.join(", ") + "]";
+    }
+}
+// task 32
+function removeFirstElement() {
+    let arrInput = document.getElementById("arrayInput32").value;
+    let result = document.getElementById("result32");
+
+    if (arrInput === "") {
+        result.innerText = "Please enter an array";
+    } else {
+        // Convert input string to array
+        let arr = arrInput.split(",").map(item => item.trim());
+        arr.shift(); // Remove the first element
+        result.innerText = "Updated Array: [" + arr.join(", ") + "]";
+    }
+}
+// task 32
+function arrayLength() {
+    let arrInput = document.getElementById("arrayInput33").value;
+    let result = document.getElementById("result33");
+
+    if (arrInput === "") {
+        result.innerText = "Please enter an array";
+    } else {
+        // Convert input string to array
+        let arr = arrInput.split(",").map(item => item.trim());
+        result.innerText = "Length of the array: " + arr.length;
+    }
+}
+// task 33
+function checkElement() {
+    let arrInput = document.getElementById("arrayInput34").value;
+    let element = document.getElementById("element34").value;
+    let result = document.getElementById("result34");
+
+    if (arrInput === "" || element === "") {
+        result.innerText = "Please enter both array and element";
+    } else {
+        // Convert input string to array
+        let arr = arrInput.split(",").map(item => item.trim());
+        
+        if (arr.includes(element)) {
+            result.innerText = `"${element}" exists in the array ✅`;
+        } else {
+            result.innerText = `"${element}" does NOT exist in the array ❌`;
+        }
+    }
+}
+// task 35
+function sortArray() {
+    let input = document.getElementById("arrayInput35").value;
+    let result = document.getElementById("result35");
+
+    if (input === "") {
+        result.innerText = "Please enter numbers";
+        return;
+    }
+
+    // Convert input string to an array of numbers
+    let arr = input.split(",").map(num => Number(num.trim()));
+
+    // Sort in ascending order
+    arr.sort((a, b) => a - b);
+
+    result.innerText = "Sorted Array (Ascending): " + arr.join(", ");
+}
+// task 36
+function reverseArray() {
+    let input = document.getElementById("arrayInput36").value;
+    let result = document.getElementById("result36");
+
+    if (input === "") {
+        result.innerText = "Please enter some numbers";
+        return;
+    }
+
+    // Convert input string to an array of numbers
+    let arr = input.split(",").map(num => Number(num.trim()));
+
+    // Reverse the array
+    arr.reverse();
+
+    result.innerText = "Reversed Array: " + arr.join(", ");
+}
+// task 37
+function sumArray() {
+    let input = document.getElementById("arrayInput37").value;
+    let result = document.getElementById("result37");
+
+    if (input === "") {
+        result.innerText = "Please enter some numbers";
+        return;
+    }
+
+    // Convert input string to an array of numbers
+    let arr = input.split(",").map(num => Number(num.trim()));
+
+    // Calculate sum
+    let sum = 0;
+    for (let i = 0; i < arr.length; i++) {
+        sum += arr[i];
+    }
+
+    result.innerText = "Sum of all elements: " + sum;
+}
+// task 38
+function findSmallest() {
+    let input = document.getElementById("arrayInput38").value;
+    let result = document.getElementById("result38");
+
+    if (input === "") {
+        result.innerText = "Please enter some numbers";
+        return;
+    }
+
+    // Convert input string to an array of numbers
+    let arr = input.split(",").map(num => Number(num.trim()));
+
+    // Initialize smallest with the first element
+    let smallest = arr[0];
+
+    // Loop through array to find the smallest
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] < smallest) {
+            smallest = arr[i];
+        }
+    }
+
+    result.innerText = "Smallest number is: " + smallest;
+}
+// task 39
+function mergeArrays() {
+    let inputA = document.getElementById("arrayInput39a").value;
+    let inputB = document.getElementById("arrayInput39b").value;
+    let result = document.getElementById("result39");
+
+    if (inputA === "" || inputB === "") {
+        result.innerText = "Please enter both arrays";
+        return;
+    }
+
+    // Convert input strings to arrays of numbers
+    let arrA = inputA.split(",").map(num => Number(num.trim()));
+    let arrB = inputB.split(",").map(num => Number(num.trim()));
+
+    // Merge arrays
+    let mergedArray = arrA.concat(arrB);
+
+    result.innerText = "Merged Array: [" + mergedArray.join(", ") + "]";
+}
+// task 40
+function removeDuplicates() {
+    let input = document.getElementById("arrayInput40").value;
+    let result = document.getElementById("result40");
+
+    if (input === "") {
+        result.innerText = "Please enter an array";
+        return;
+    }
+
+    // Convert input string to array of numbers
+    let arr = input.split(",").map(num => Number(num.trim()));
+
+    // Remove duplicates using Set
+    let uniqueArray = [...new Set(arr)];
+
+    result.innerText = "Array without duplicates: [" + uniqueArray.join(", ") + "]";
+}
+
+// task 41
+function storeUsername() {
+    let username = document.getElementById("usernameInput41").value;
+    let result = document.getElementById("result41");
+
+    if (username === "") {
+        result.innerText = "Please enter a username";
+        return;
+    }
+
+    // Store username in localStorage
+    localStorage.setItem("username", username);
+
+    result.innerText = "Username '" + username + "' has been stored in localStorage ✅";
+}
+// task 42
+function retrieveUsername() {
+    let result = document.getElementById("result42");
+
+    // Get the stored username from localStorage
+    let storedUsername = localStorage.getItem("username");
+
+    if (storedUsername) {
+        result.innerText = "Stored Username: " + storedUsername + " ✅";
+    } else {
+        result.innerText = "No username found in localStorage ❌";
+    }
+}
+// task 43
+function removeUsername() {
+    let result = document.getElementById("result43");
+
+    // Remove the stored username from localStorage
+    localStorage.removeItem("username");
+
+    // Check if it's removed
+    if (!localStorage.getItem("username")) {
+        result.innerText = "Username removed successfully ✅";
+    } else {
+        result.innerText = "Failed to remove username ❌";
+    }
+}
+// task 44
+function clearSessionData() {
+    let result = document.getElementById("result44");
+
+    // Clear all data from sessionStorage
+    sessionStorage.clear();
+
+    // Confirm clearing
+    result.innerText = "All sessionStorage data has been cleared ✅";
+}
+// task 45
+function storeArray() {
+    let input = document.getElementById("arrayInput45").value;
+    let result = document.getElementById("result45");
+
+    if (input === "") {
+        result.innerText = "Please enter some numbers";
+        return;
+    }
+
+    // Convert input string to array
+    let arr = input.split(",").map(item => item.trim());
+
+    // Store array in localStorage as JSON string
+    localStorage.setItem("myArray", JSON.stringify(arr));
+
+    result.innerText = "Array stored in localStorage ✅";
+}
+// task 46
+function convertObjectToJSON() {
+    let result = document.getElementById("result46");
+
+    // Example JavaScript object
+    let person = {
+        name: "Hema",
+        age: 25,
+        city: "Pune"
+    };
+
+    // Convert object to JSON string
+    let jsonString = JSON.stringify(person);
+
+    result.innerText = "JSON String: " + jsonString;
+}
+// task 47
+function convertJSONToObject() {
+    let result = document.getElementById("result47");
+
+    // Example JSON string
+    let jsonString = '{"name":"Hema","age":25,"city":"Pune"}';
+
+    // Convert JSON string to JavaScript object
+    let obj = JSON.parse(jsonString);
+
+    result.innerText = "JavaScript Object: " + 
+                       "Name: " + obj.name + ", " + 
+                       "Age: " + obj.age + ", " + 
+                       "City: " + obj.city;
+}
+// task 48
+function accessJSONValue() {
+    let result = document.getElementById("result48");
+
+    // Example JSON object
+    let jsonObject = {
+        "name": "Hema",
+        "age": 25,
+        "city": "Pune"
+    };
+
+    // Access specific values
+    let name = jsonObject.name;    // Access the "name"
+    let age = jsonObject.age;      // Access the "age"
+    let city = jsonObject.city;    // Access the "city"
+
+    result.innerText = "Name: " + name + ", Age: " + age + ", City: " + city;
+}
+// task 49
+function divideNumbers() {
+    let numerator = parseFloat(document.getElementById("num49a").value);
+    let denominator = parseFloat(document.getElementById("num49b").value);
+    let result = document.getElementById("result49");
+
+    try {
+        if (isNaN(numerator) || isNaN(denominator)) {
+            throw "Please enter valid numbers";
+        }
+        if (denominator === 0) {
+            throw "Division by zero is not allowed!";
+        }
+
+        let division = numerator / denominator;
+        result.innerText = numerator + " ÷ " + denominator + " = " + division;
+    } catch (err) {
+        result.innerText = "Error: " + err;
+    }
+}
+// task 50
+function checkEmptyInput() {
+    let input = document.getElementById("input0").value;
+    let result = document.getElementById("result0");
+
+    try {
+        if (input.trim() === "") {
+            throw "Input cannot be empty! ❌";
+        }
+
+        result.innerText = "You entered: " + input;
+    } catch (err) {
+        result.innerText = "Error: " + err;
+    }
+}
+
+
+
+
+
+
+
+
+
+</script>
+</html>
